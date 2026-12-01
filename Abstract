@@ -1,0 +1,24 @@
+Department:FED
+Subject:DATA STRUCTURES AND ALGORITHMS – 1(26SC1203E)
+Academic Year:	I-II Semester (2026-27)
+Faculty Name:	Dr. K. Sreeram Murthy
+Student Name:	B Bhavani Bai  ,	Lakshmi Vinaya
+Roll Number  : 	2620030465	 ,   2620030498
+Contact Number:	7207930444	
+    Branch    :	CSE SECTION :2, CSE SECTION :2
+Course Outcome	
+Project Title: CampusBite: Canteen Order Analytics
+Keywords: Data Analytics, Java, Canteen Management, Order Tracking, Sales Analysis, Food Demand Prediction, Customer Preferences,
+           Data   Visualization ,  Inventory Management.
+
+Abstract – CampusBite: Canteen Order Analytics
+CampusBite is a data analytics-based project designed to analyze food ordering patterns in a college canteen. Every day,
+students purchase different food items, but canteen management may not have proper information about which items are most popular,
+which time has the highest number of orders, and how much revenue is generated.
+This project collects and analyzes canteen order data, including food item names, quantities, prices, order dates, and order timings.
+Using data analysis and visualization techniques, the system identifies popular food items,
+peak ordering hours, daily sales, and customer preferences.
+The collected data is represented through graphs, charts, and dashboards to make the results easy to understand.
+These insights help canteen management make better decisions about food preparation, stock management, and reducing food wastage.
+The main objective of CampusBite is to transform ordinary canteen order records into useful information for smarter and more efficient canteen management.
+
